@@ -1,1 +1,4 @@
-[cluedo-mockup2.pdf](https://github.com/step-8/cluedo-karamchand/files/9274543/cluedo-mockups.pdf)
+
+
+[cluedo-mockups.pdf](https://github.com/step-8/cluedo-karamchand/files/9274548/cluedo-mockups.pdf)
+
