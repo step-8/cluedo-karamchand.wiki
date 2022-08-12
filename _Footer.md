@@ -25,29 +25,29 @@ You have to find out:
   * Accuse
   * Pass
 
-* When your turn is over, you can pass to the other player.
+* When your turn is over, you can pass the turn to the next player.
 
 * Roll dice:
-  * You can move your token in the paths.
+  * You can move in the corridor(on tiles).
   * You can move into a room.
 
-* Enter or leave room:
+* Enter or leave a room:
   * You can roll the die and move into the room through doors.
   * You can use the Secret Passages to go to another room.
   * You can be called by other players during suspicion.
 
 * Suspect:
-  * As soon as you enter a room, you can suspect by clicking on suspect button.
-  * You have to select a weapon and a character to suspect.
+  * As soon as you enter into a room, you can suspect by clicking on suspect button.
+  * You have to select a weapon and a character to suspect when you are inside the room.
 
 * Rule out suspicion:
-  * If you have any of the suspected cards, reveal it to the suspector.
+  * If you have any of the suspected cards, reveal it to the player who suspected.
   * Click on the card you want to reveal.
 
 * Accuse:
   * If you've figured out the cards in the envelope, you can accuse on your turn.
   * Click on the accuse button and select all three cards.
-  * You can accuse at any point of you turn.
+  * You can accuse at any point on your turn.
 
 * Winning the game:
   * First person to guess and accuse correctly wins the game.
